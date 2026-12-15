@@ -206,8 +206,8 @@ const MainApp: React.FC = () => {
 
                 <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base dark:text-slate-300">
                   {lang === 'ar'
-                    ? 'دمج وتقسيم PDF، ضغط الصور، تنسيق منشورات لينكدإن، إصلاح النص العربي، فواتير عربية، تحويل هجري/ميلادي، ورموز QR — كل شيء يُعالج محلياً على جهازك ولا يغادر متصفحك أبداً.'
-                    : 'Merge & split PDFs, compress images, format LinkedIn posts, fix Arabic RTL text, create VAT invoices, convert Hijri dates, and generate QR codes — processed 100% locally on your device.'}
+                    ? 'دمج وتقسيم وتدوير PDF، ضغط الصور والعلامة المائية، تنسيق منشورات لينكدإن، إصلاح النص العربي، تحويل هجري/ميلادي، حاسبة العمر، ورموز QR — كل شيء يُعالج محلياً على جهازك ولا يغادر متصفحك أبداً.'
+                    : 'Merge, split & rotate PDFs, compress & watermark images, format LinkedIn posts, fix Arabic RTL text, convert Hijri dates, decode JWTs & generate QR codes — processed 100% locally on your device.'}
                 </p>
 
                 {/* Inline Search */}
@@ -220,8 +220,8 @@ const MainApp: React.FC = () => {
                       onChange={(e) => setSearchQuery(e.target.value)}
                       placeholder={
                         lang === 'ar'
-                          ? 'ابحث عن أداة... (مثل: لينكدإن، PDF، ضغط صور، فاتورة، هجري)'
-                          : 'Filter tools... (e.g. LinkedIn, PDF, compress, invoice, Hijri)'
+                          ? 'ابحث عن أداة... (مثل: لينكدإن، PDF، ضغط صور، علامة مائية، هجري، JWT)'
+                          : 'Filter tools... (e.g. LinkedIn, PDF, compress, watermark, Hijri, JWT)'
                       }
                       className="w-full rounded-2xl border border-slate-200 bg-white py-3 ps-11 pe-4 text-sm text-slate-900 shadow-xs transition focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none dark:border-slate-700 dark:bg-slate-950/80 dark:text-white"
                     />

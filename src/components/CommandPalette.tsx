@@ -73,8 +73,8 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({ open, onClose, o
             onChange={(e) => setQuery(e.target.value)}
             placeholder={
               lang === 'ar'
-                ? 'ابحث بالعربية أو الإنجليزية... (مثال: دمج، لينكدإن، فاتورة، QR)'
-                : 'Search in Arabic or English... (e.g. pdf, linkedin, invoice, qr)'
+                ? 'ابحث بالعربية أو الإنجليزية... (مثال: دمج، لينكدإن، علامة مائية، QR، JWT)'
+                : 'Search in Arabic or English... (e.g. pdf, linkedin, watermark, qr, jwt)'
             }
             className="w-full bg-transparent text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none dark:text-white"
           />
